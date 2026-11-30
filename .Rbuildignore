@@ -7,3 +7,7 @@
 ^README\.Rmd$
 ^paper\.md$
 ^paper_build$
+^doc$
+^Meta$
+^cran-comments\.md$
+^DESCRIPTION\.backup$
