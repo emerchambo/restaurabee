@@ -3,16 +3,21 @@ Type: Package
 Title: Prioritization of Plant Species for Ecological Restoration Using
          Plant-Pollinator Interaction Networks
 Version: 0.3.0
-Authors@R: person( given = "Emerson", family = "Dechechi Chambó", email =
+Authors@R: c( person( given = "Emerson Dechechi", family = "Chambó", email =
          "chamboed@ufrb.edu.br", role = c("aut", "cre"), comment = c(ORCID =
-         "0000-0003-3507-3106") )
+         "0000-0003-3507-3106") ), person("Miriam Monteiro da", "Costa", role
+         = "aut"), person("Wesley Lopes", "Vilela", role = "aut"),
+         person("Raissa Castro", "Nunes", role = "aut"), person("Ryan Mota",
+         "Mendes", role = "aut"), person("Edmilson Santos", "Silva", role =
+         "aut"), person("Carlos Alfredo Lopes de", "Carvalho", role = "aut") )
 Description: Provides a workflow for prioritizing plant species for ecological
-         restoration based on plant-pollinator interaction networks. The package
-         calculates the Interaction Importance Index (IIP), species specialization
-         (d'), the Interaction-based Restoration Priority Index (IPR), sensitivity
-         analyses, and network-level metrics. Additional functions calculate the
-         coverage of recorded bee species by selected plants and assess plant
-         selection stability through bootstrap resampling of sampling units.
+         restoration based on plant-pollinator interaction networks. The
+         package calculates the Interaction Importance Index (IIP), species
+         specialization (d'), the Interaction-based Restoration Priority Index
+         (IPR), sensitivity analyses, and network-level metrics. Additional
+         functions calculate the coverage of recorded bee species by selected
+         plants and assess plant selection stability through bootstrap
+         resampling of sampling units.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Depends: R (>= 4.1.0)

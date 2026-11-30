@@ -11,3 +11,4 @@
 ^Meta$
 ^cran-comments\.md$
 ^DESCRIPTION\.backup$
+^win-builder-check\.log$
